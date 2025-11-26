@@ -1,0 +1,19 @@
+# Dipendenze
+node_modules
+
+# Build / cache Next.js
+.next
+out
+
+# Log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# Altro
+pnpm-lock.yaml
